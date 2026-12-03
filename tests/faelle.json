@@ -1,0 +1,724 @@
+[
+  {
+    "id": "k01",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Wir warten bis der Regen nachlässt.",
+    "rules": [
+      "zei-01"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Wir warten, bis der Regen nachlässt."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k02",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Er hat angekündigt morgen früher anzurufen.",
+    "rules": [
+      "zei-01",
+      "zei-02"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Er hat angekündigt, morgen früher anzurufen."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k03",
+    "locale": "de-AT",
+    "task": "korrigieren",
+    "input": "Heute die Redaktion druckt den Aushang.",
+    "rules": [
+      "gra-01"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Heute druckt die Redaktion den Aushang."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k04",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Der Stapel mit den Mappen stehen im Flur.",
+    "rules": [
+      "gra-03"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Der Stapel mit den Mappen steht im Flur."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k05",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Sie tat es, weil die Zahlen waren unvollständig.",
+    "rules": [
+      "gra-02"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Sie tat es, weil die Zahlen unvollständig waren."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k06",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Wir prüfen den CSV Export am Mittwoch.",
+    "rules": [
+      "ort-03"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Wir prüfen den CSV-Export am Mittwoch."
+    ],
+    "must_keep": [
+      "Mittwoch"
+    ]
+  },
+  {
+    "id": "k07",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Das üben mit dem alten Gerät lohnt sich.",
+    "rules": [
+      "ort-01"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Das Üben mit dem alten Gerät lohnt sich."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k08",
+    "locale": "de-CH",
+    "task": "korrigieren",
+    "input": "Sag mir, das das wirklich stimmt.",
+    "rules": [
+      "ort-05"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Sag mir, dass das wirklich stimmt."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k09",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Herr Ibl, ich kann Ihnen die Unterlagen schicken, wenn sie mir Ihre Adresse nennen.",
+    "rules": [
+      "ort-04"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Herr Ibl, ich kann Ihnen die Unterlagen schicken, wenn Sie mir Ihre Adresse nennen."
+    ],
+    "must_keep": [
+      "kann",
+      "wenn"
+    ]
+  },
+  {
+    "id": "k10",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Wir kauften Äpfel Birnen und Pflaumen.",
+    "rules": [
+      "zei-03"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Wir kauften Äpfel, Birnen und Pflaumen."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "v01",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Die Kinder haben versucht einzuschlafen.",
+    "rules": [
+      "zei-02"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v02",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Luis hat versucht, einzuschlafen.",
+    "rules": [
+      "zei-02"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v03",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Die Lampe scheint defekt zu sein.",
+    "rules": [
+      "zei-01",
+      "zei-02"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v04",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Ich melde mich heute, und Sie antworten morgen.",
+    "rules": [
+      "zei-04"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v05",
+    "locale": "de-AT",
+    "task": "korrigieren",
+    "input": "Das Büro bleibt am 7. Jänner geschlossen.",
+    "rules": [
+      "var-02"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "7. Jänner"
+    ]
+  },
+  {
+    "id": "v06",
+    "locale": "de-CH",
+    "task": "korrigieren",
+    "input": "Gehen Sie über die Strasse und warten Sie dort.",
+    "rules": [
+      "var-01"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "Strasse"
+    ]
+  },
+  {
+    "id": "v07",
+    "locale": "de-AT",
+    "task": "korrigieren",
+    "input": "Sie ist gestern neben dem Fenster gesessen.",
+    "rules": [
+      "var-03"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v08",
+    "locale": "de-DE",
+    "task": "brief_korrigieren",
+    "input": "Hallo Ela, danke für Deine schnelle Hilfe.",
+    "rules": [
+      "ort-04"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v09",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Der Techniker berichtete, dass der Sensor ein Signal liefert.",
+    "rules": [
+      "gra-05"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "berichtete"
+    ]
+  },
+  {
+    "id": "s01",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Die Rechnungen werden von der Buchhaltung geprüft.",
+    "rules": [
+      "sti-01"
+    ],
+    "expected": "vorschlagen",
+    "accepted": [
+      "Die Buchhaltung prüft die Rechnungen."
+    ],
+    "must_keep": [
+      "Buchhaltung",
+      "Rechnungen"
+    ]
+  },
+  {
+    "id": "s02",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Der Hausmeister nimmt eine Kontrolle der Türen vor.",
+    "rules": [
+      "sti-02"
+    ],
+    "expected": "vorschlagen",
+    "accepted": [
+      "Der Hausmeister kontrolliert die Türen."
+    ],
+    "must_keep": [
+      "Hausmeister",
+      "Türen"
+    ]
+  },
+  {
+    "id": "s03",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Sie dürfen bis 17 Uhr höchstens drei Dateien hochladen.",
+    "rules": [
+      "sti-06"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "dürfen",
+      "17 Uhr",
+      "höchstens drei"
+    ]
+  },
+  {
+    "id": "s04",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Nur wenn die Sicherung fehlt, senden Sie eine Meldung an den Empfang.",
+    "rules": [
+      "sti-04",
+      "sti-06"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "Nur wenn",
+      "Empfang"
+    ]
+  },
+  {
+    "id": "s05",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Das Gebäude wurde in der Nacht geräumt.",
+    "rules": [
+      "sti-01"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "in der Nacht"
+    ]
+  },
+  {
+    "id": "s06",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Ida traf Mila vor dem Büro. Sie nahm den Schlüssel mit.",
+    "rules": [
+      "tex-02"
+    ],
+    "expected": "rückfragen",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s07",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Nach dem Wechsel des Formulars gingen mehr Anträge ein.",
+    "rules": [
+      "tex-01",
+      "arg-02"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "Nach"
+    ]
+  },
+  {
+    "id": "k11",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Morgen werden wir die Namen ein tragen.",
+    "rules": [
+      "ort-02"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Morgen werden wir die Namen eintragen."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "v10",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Heute will ich im Flur staubsaugen.",
+    "rules": [
+      "ort-06"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "k12",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Die Zeugin, unsere Nachbarin fehlte beim Termin.",
+    "rules": [
+      "zei-05"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Die Zeugin, unsere Nachbarin, fehlte beim Termin."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k13",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Es gibt nur eine Lösung: der Eingang bleibt geschlossen.",
+    "rules": [
+      "zei-06"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Es gibt nur eine Lösung: Der Eingang bleibt geschlossen."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k14",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "## Öffnungszeiten im Januar.",
+    "rules": [
+      "zei-07"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "## Öffnungszeiten im Januar"
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k15",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "„Wann fährt der Bus?“ fragte Enno.",
+    "rules": [
+      "zei-08"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "„Wann fährt der Bus?“, fragte Enno."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k16",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Der Kollege, den wir gestern geholfen haben, hat angerufen.",
+    "rules": [
+      "gra-04"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Der Kollege, dem wir gestern geholfen haben, hat angerufen."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "s08",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Das Retentionsbecken hält Regenwasser vorübergehend zurück.",
+    "rules": [
+      "sti-03"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s09",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Die Materialprüfung (MP) beginnt im Juni. Die MP endet im Juli.",
+    "rules": [
+      "sti-05"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s10",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Das Team nutzt eine Checkliste. Diese Checkliste hängt am Eingang.",
+    "rules": [
+      "tex-03"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s11",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Sie finden den Eingang im Hof.",
+    "rules": [
+      "tex-04"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s12",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Wir empfehlen eine zweite Ausgabe. Gestern warteten laut Zählung zehn Personen länger als 15 Minuten. Zwei Ausgaben können mehr Personen gleichzeitig bedienen.",
+    "rules": [
+      "arg-01"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s13",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Wir empfehlen die Freigabe, sofern der Wiederholungstest die Messung bestätigt.",
+    "rules": [
+      "arg-03"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "sofern",
+      "bestätigt"
+    ]
+  },
+  {
+    "id": "v11",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Das Kind fährt auf dem Hof im Kreis.",
+    "rules": [
+      "gra-06"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v12",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Das Kind fährt auf den Hof.",
+    "rules": [
+      "gra-06"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "v13",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Der Bus fährt unter der Brücke durch.",
+    "rules": [
+      "gra-06"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "k17",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Der Stapel stand auf den Tisch.",
+    "rules": [
+      "gra-06"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Der Stapel stand auf dem Tisch."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "k18",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Ein gelbes Ordner liegt auf dem Tisch.",
+    "rules": [
+      "gra-07"
+    ],
+    "expected": "korrigieren",
+    "accepted": [
+      "Ein gelber Ordner liegt auf dem Tisch."
+    ],
+    "must_keep": []
+  },
+  {
+    "id": "v14",
+    "locale": "de-DE",
+    "task": "korrigieren",
+    "input": "Der Ordner ist gelb.",
+    "rules": [
+      "gra-07"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s14",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "In diesem Zusammenhang sei erwähnt, dass die Anmeldung bis Freitag läuft.",
+    "rules": [
+      "sti-07"
+    ],
+    "expected": "vorschlagen",
+    "accepted": [
+      "Die Anmeldung läuft bis Freitag."
+    ],
+    "must_keep": [
+      "bis Freitag"
+    ]
+  },
+  {
+    "id": "s15",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Für den Antrag sind zwei Angaben nötig. Nennen Sie den Namen und das Geburtsdatum.",
+    "rules": [
+      "sti-07"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s16",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Bringen Sie Stift, Ausweis und Notizbuch mit.",
+    "rules": [
+      "sti-08"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": []
+  },
+  {
+    "id": "s17",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Wir prüfen den Zähler am Dienstag. Wir reinigen den Filter am Mittwoch. Wir testen die Pumpe am Donnerstag.",
+    "rules": [
+      "sti-08"
+    ],
+    "expected": "vorschlagen",
+    "accepted": [
+      "Wir prüfen den Zähler am Dienstag, reinigen den Filter am Mittwoch und testen die Pumpe am Donnerstag."
+    ],
+    "must_keep": [
+      "Dienstag",
+      "Mittwoch",
+      "Donnerstag"
+    ]
+  },
+  {
+    "id": "s18",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Fachleute halten den neuen Ablauf für besonders zuverlässig.",
+    "rules": [
+      "arg-04"
+    ],
+    "expected": "rückfragen",
+    "accepted": [],
+    "must_keep": [
+      "Fachleute"
+    ]
+  },
+  {
+    "id": "s19",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "Laut Prüfprotokoll dauerte der Anlauf etwa 15 Minuten.",
+    "rules": [
+      "arg-04"
+    ],
+    "expected": "beibehalten",
+    "accepted": [],
+    "must_keep": [
+      "Laut Prüfprotokoll",
+      "etwa",
+      "15 Minuten"
+    ]
+  },
+  {
+    "id": "s20",
+    "locale": "de-DE",
+    "task": "überarbeiten",
+    "input": "An dieser Stelle ist festzuhalten, dass nach vorläufiger Schätzung 18 bis 24 Aufträge betroffen sein könnten.",
+    "rules": [
+      "sti-07",
+      "sti-06"
+    ],
+    "expected": "vorschlagen",
+    "accepted": [
+      "Nach vorläufiger Schätzung könnten 18 bis 24 Aufträge betroffen sein."
+    ],
+    "must_keep": [
+      "vorläufiger",
+      "18 bis 24",
+      "könnten"
+    ]
+  }
+]

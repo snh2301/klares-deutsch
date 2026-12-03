@@ -1,0 +1,11 @@
+# Fachlich publizierte Beispiele
+
+| Fall | Was sich an der Fundstelle prüfen lässt | Herkunft und Status |
+| --- | --- | --- |
+| Aktiv, wenn der Handelnde bekannt ist | „Der Antrag wird von Mike eingereicht.“ → „Mike reicht den Antrag ein.“ | [Servicestandard des Bundes, Satzebene](https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/). Wörtlicher Auszug. Die [Nutzungshinweise](https://servicestandard.gov.de/open-source/) gestatten die Nutzung der Texte vorbehaltlich ausgewiesener Ausnahmen. Quelle getrennt von der Projektlizenz. |
+| Nicht erweiterter zu-Infinitiv | In § 73 E2 stehen die zwei Fassungen mit und ohne Komma direkt untereinander. | [Rat für deutsche Rechtschreibung, § 73 E2](https://grammis.ids-mannheim.de/rechtschreibung/6203). Amtlich publiziert. Fundstelle verlinkt. |
+| Zu-Infinitiv als Teil eines mehrteiligen Prädikats | § 73 E4 stellt das mehrteilige Prädikat dem infiniten Nebensatz gegenüber. | [Rat für deutsche Rechtschreibung, § 73 E4](https://grammis.ids-mannheim.de/rechtschreibung/6203). Amtlich publiziert. Fundstelle verlinkt. |
+| Aufforderung und Frist | Ein Merkblattsatz zur fristgerechten Antragstellung und eine direkte Ansprache stehen nebeneinander. | [IDS und Normenkontrollrat Baden-Württemberg, Handreichung, Abschnitt 2.4, S. 22](https://www.normenkontrollrat-bw.de/fileadmin/_normenkontrollrat/PDFs/News/200311_NKR-BW_IDS_Handreichung_Verstaendlichkeit_behoerdliche_Texte.pdf). Fachlich publiziert. Fundstelle verlinkt. |
+| Satzverbindung mit Konnektor | Beispiele zeigen, wie ein Konnektor etwa eine Bedingung, Folge oder Einräumung markiert. | [IDS grammis, Konnektoren, typische Beispiele](https://grammis.ids-mannheim.de/systematische-grammatik/1182). Fachlich publiziert. Fundstelle verlinkt. |
+| Vereinfachen auf Satz- und Textebene | Abschnitt 3 und Fußnote 8 verweisen auf professionell vereinfachte Paare mit unterschiedlich starken Eingriffen. | [Stodden, Momen und Kallmeyer, DEplain](https://aclanthology.org/2023.acl-long.908/). Wissenschaftlich publiziert. Fundstelle verlinkt. |
+| Regionale Perfektbildung | Sätze mit „haben“ und „sein“ illustrieren den regionalen Gebrauch und werden mit Korpusbelegen eingeordnet. | [IDS grammis, Regionale Varianten beim Perfekt](https://grammis.ids-mannheim.de/fragen/87). Fachlich publiziert. Fundstelle verlinkt. |

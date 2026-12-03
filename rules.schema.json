@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Klares Deutsch – Regelexport",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "version",
+    "rules"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "rules": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^(ort|zei|gra|sti|tex|arg|var)-[0-9]{2}$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/rule"
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reference",
+        "url"
+      ],
+      "properties": {
+        "reference": {
+          "$ref": "#/$defs/text"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$"
+        }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "topic",
+        "status",
+        "locales",
+        "path",
+        "scope",
+        "decision",
+        "example",
+        "boundary",
+        "sources",
+        "keywords"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "topic": {
+          "enum": [
+            "rechtschreibung",
+            "zeichensetzung",
+            "grammatik",
+            "stil",
+            "textzusammenhang",
+            "argumentation",
+            "sprachvarianten"
+          ]
+        },
+        "status": {
+          "enum": [
+            "pflicht",
+            "variante",
+            "empfehlung"
+          ]
+        },
+        "locales": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "de",
+              "de-DE",
+              "de-AT",
+              "de-CH"
+            ]
+          }
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^regeln/(ort|zei|gra|sti|tex|arg|var)-[0-9]{2}\\.md$"
+        },
+        "scope": {
+          "$ref": "#/$defs/text"
+        },
+        "decision": {
+          "$ref": "#/$defs/text"
+        },
+        "example": {
+          "$ref": "#/$defs/text"
+        },
+        "boundary": {
+          "$ref": "#/$defs/text"
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    }
+  }
+}

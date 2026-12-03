@@ -1,0 +1,1078 @@
+{
+  "schema_version": "2",
+  "version": "0.2.0",
+  "rules": {
+    "arg-01": {
+      "title": "Behauptung, Begründung und Beleg erkennbar machen",
+      "topic": "argumentation",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "These Grund Beleg",
+        "Argument belegen"
+      ],
+      "path": "regeln/arg-01.md",
+      "scope": "Texte, die eine Entscheidung, Einschätzung oder Empfehlung begründen.",
+      "decision": "Nenne die Behauptung, den Grund und den dazu passenden Beleg. Erläutere den Schluss, wenn er für die Lesenden nicht unmittelbar sichtbar ist. Weise fehlende Belege als offene Frage aus.",
+      "example": "Vorschlagen: „Wir empfehlen zwei Abholfenster. Laut Zählliste kamen 18 von 24 Abholungen an den beiden Stoßzeiten. Ein Fenster pro Stoßzeit deckt daher die beobachtete Nachfrage besser ab als ein einzelnes Fenster.“ Die Zahlen gehören zu einem fiktiven Prüffall.",
+      "boundary": "Eine kurze Wegbeschreibung kann ohne Argument auskommen. Eine Empfehlung mit strittiger Wirkung braucht dagegen einen nachvollziehbaren Grund.",
+      "sources": [
+        {
+          "reference": "Schreibzentrum der TU Dresden, „Starthilfe Schreiben“, S. 44–45, Argumentation in wissenschaftlichen Texten",
+          "url": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/schreibzentrum/infothek/181121_SZD_Starthilfe_dt_pdf_web.pdf?lang=de"
+        }
+      ]
+    },
+    "arg-02": {
+      "title": "Befund und Schlussfolgerung mit ihrer Reichweite formulieren",
+      "topic": "argumentation",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Befund",
+        "Schlussfolgerung",
+        "Verallgemeinerung"
+      ],
+      "path": "regeln/arg-02.md",
+      "scope": "Aussagen über Wirkungen, Zusammenhänge oder Verallgemeinerungen.",
+      "decision": "Nenne den beobachteten Befund und die Bezugsgruppe. Mache eine Deutung als Deutung kenntlich. Prüfe, ob die Belegstelle eine Ursache, eine zeitliche Folge oder nur einen Zusammenhang stützt.",
+      "example": "Vorschlagen: „Die Probe zeigt, dass das Formular überall besser funktioniert.“ → „In den beiden beobachteten Fällen war das neue Formular schneller ausgefüllt.“ Voraussetzung sind genau zwei entsprechend dokumentierte Fälle.",
+      "boundary": "Eine Zeitangabe wie „nach der Umstellung“ bleibt bestehen, wenn keine Aussage über die Ursache belegt ist.",
+      "sources": [
+        {
+          "reference": "Schreibzentrum der TU Dresden, „Starthilfe Schreiben“, S. 44–45, tragfähige Argumente und Begründung",
+          "url": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/schreibzentrum/infothek/181121_SZD_Starthilfe_dt_pdf_web.pdf?lang=de"
+        },
+        {
+          "reference": "Schreibzentrum der Ruhr-Universität Bochum, „Überarbeiten ganz konkret“, Abschnitt 3, Argumentationsebene",
+          "url": "https://www.zfw.rub.de/wp-content/uploads/2024/09/Ueberarbeiten-ganz-konkret.pdf"
+        }
+      ]
+    },
+    "arg-03": {
+      "title": "Eine Einschränkung dort nennen, wo sie den Schluss verändert",
+      "topic": "argumentation",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Einschränkung der Empfehlung",
+        "Gegenargument"
+      ],
+      "path": "regeln/arg-03.md",
+      "scope": "Abwägungen und Empfehlungen, deren Geltung an eine belegte Einschränkung gebunden ist.",
+      "decision": "Nenne einen relevanten Einwand oder eine Bedingung in unmittelbarer Nähe der Empfehlung. Halte fest, für wen oder unter welchen Voraussetzungen sie gilt.",
+      "example": "Vorschlagen: „Wir empfehlen das Formular. Im Versuch gab es Probleme auf älteren Geräten.“ → „Wir empfehlen das Formular für aktuelle Geräte. Auf älteren Geräten traten im Versuch Probleme auf.“ Nur wenn sich die Empfehlung tatsächlich auf aktuelle Geräte beschränkt. Sonst lasse sie offen und nenne den Befund.",
+      "boundary": "Wenn die Einschränkung bloß denkbar ist, kennzeichne sie als offene Annahme. Stelle sie nicht als beobachteten Befund dar.",
+      "sources": [
+        {
+          "reference": "Schreibzentrum der TU Dresden, „Starthilfe Schreiben“, S. 44–45, Argumentationsstruktur und Gegenargumente",
+          "url": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/schreibzentrum/infothek/181121_SZD_Starthilfe_dt_pdf_web.pdf?lang=de"
+        }
+      ]
+    },
+    "arg-04": {
+      "title": "Vage Berufungen auf Quellen klären",
+      "topic": "argumentation",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Studien zeigen",
+        "Experten sagen",
+        "Quellen fehlen",
+        "vage Zuschreibung",
+        "Belegfrage"
+      ],
+      "path": "regeln/arg-04.md",
+      "scope": "Aussagen, die sich auf unbestimmte Studien, Fachleute, Zahlen oder einen angeblichen Konsens berufen.",
+      "decision": "Frage nach einer identifizierbaren Quelle und prüfe, welche Aussage sie trägt. Kennzeichne den Belegstatus, wenn eine Antwort aussteht. Verwandle eine zugeschriebene oder ungesicherte Aussage bei der Überarbeitung nicht in eine eigene Tatsachenbehauptung.",
+      "example": "Rückfragen: „Studien zeigen, dass das Formular die Bearbeitung beschleunigt.“ → „Welche Untersuchung belegt die kürzere Bearbeitungszeit?“",
+      "boundary": "„Nach Angaben des Teams dauerte der Probelauf 20 Minuten.“ Beibehalten, wenn diese Zuschreibung vorliegt. Der Satz behauptet keine unabhängig gemessene Dauer.",
+      "sources": [
+        {
+          "reference": "Schreibzentrum der TU Dresden, Starthilfe Schreiben, S. 44–45: Argumentation",
+          "url": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/schreibzentrum/infothek/181121_SZD_Starthilfe_dt_pdf_web.pdf?lang=de"
+        },
+        {
+          "reference": "Humanizer (Deutsch), Entscheidungstabelle zur Evidenz",
+          "url": "https://github.com/F-DK/humanizer-de/blob/main/SKILL.md"
+        }
+      ]
+    },
+    "gra-01": {
+      "title": "Verbzweitstellung im Hauptsatz",
+      "topic": "grammatik",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Verb an zweiter Stelle",
+        "Verbzweitstellung",
+        "Vorfeld"
+      ],
+      "path": "regeln/gra-01.md",
+      "scope": "Selbstständige Aussagesätze im typischen schriftsprachlichen Verbzweitsatz.",
+      "decision": "Setze die finite Verbform an die zweite Satzgliedposition. Vor ihr kann auch eine Wortgruppe, ein Nebensatz oder ein anderes Satzglied als das Subjekt stehen.",
+      "example": "Korrigieren: „Nach dem Termin wir senden die Notiz.“ → „Nach dem Termin senden wir die Notiz.“",
+      "boundary": "„Senden wir die Notiz?“ ist eine Entscheidungsfrage mit Verb an erster Position. Lass die Satzart bei der Korrektur unverändert.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Stellungsfelder und Satzklammer, Abschnitt „Das Vorfeld“",
+          "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1241"
+        },
+        {
+          "reference": "IDS grammis, Vorfeld",
+          "url": "https://grammis.ids-mannheim.de/systematische-grammatik/809"
+        }
+      ]
+    },
+    "gra-02": {
+      "title": "Finites Verb im eingeleiteten Nebensatz ans Ende setzen",
+      "topic": "grammatik",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Verbletztstellung",
+        "Nebensatz",
+        "Wortstellung nach weil"
+      ],
+      "path": "regeln/gra-02.md",
+      "scope": "Schriftsprachliche Nebensätze mit Einleitern wie „weil“, „dass“ oder „obwohl“.",
+      "decision": "Stelle das finite Verb im gewöhnlichen untergeordneten Satz an das Ende der rechten Satzklammer. Prüfe bei komplexen Verbgruppen die Sonderstellung modaler Hilfsverbformen.",
+      "example": "Korrigieren: „Wir warten, weil der Kurier ist unterwegs.“ → „Wir warten, weil der Kurier unterwegs ist.“",
+      "boundary": "„Sie sagte, sie komme später.“ Dieser uneingeleitete Nebensatz folgt einer anderen Stellung. Siehe `gra-05`.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Stellungsfelder und Satzklammer",
+          "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1241"
+        },
+        {
+          "reference": "IDS grammis, Besonderheiten in der Position des Verbs",
+          "url": "https://grammis.ids-mannheim.de/progr%40mm/6851"
+        }
+      ]
+    },
+    "gra-03": {
+      "title": "Subjekt und finites Verb im Numerus abstimmen",
+      "topic": "grammatik",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Subjekt Verb Kongruenz",
+        "Singular oder Plural"
+      ],
+      "path": "regeln/gra-03.md",
+      "scope": "Sätze mit eindeutig bestimmtem Subjekt und eindeutiger Numeruszuweisung.",
+      "decision": "Richte Person und Numerus des finiten Verbs am grammatischen Subjekt aus. Dazwischenstehende Substantive bestimmen die Verbform nicht.",
+      "example": "Korrigieren: „Die Liste der Teilnehmer fehlen.“ → „Die Liste der Teilnehmer fehlt.“",
+      "boundary": "„An der Tür hängen zwei Listen.“ Das Subjekt steht hinter dem Verb. Bei strittigen Mengen- oder Koordinationskonstruktionen ist eine Einzelprüfung nötig.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Kongruenz",
+          "url": "https://grammis.ids-mannheim.de/sgt/2274"
+        },
+        {
+          "reference": "IDS grammis, Subjekt",
+          "url": "https://grammis.ids-mannheim.de/sgt/2278"
+        }
+      ]
+    },
+    "gra-04": {
+      "title": "Kasus bei „helfen“ und im Relativsatz bestimmen",
+      "topic": "grammatik",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Relativpronomen",
+        "Dativ nach helfen",
+        "Rektion von helfen"
+      ],
+      "path": "regeln/gra-04.md",
+      "scope": "Kasus beim Verb „helfen“ und bei Relativpronomen. Räumliche Wechselpräpositionen behandelt `gra-06`.",
+      "decision": "Verwende bei „jemandem helfen“ den Dativ für die Person, die Hilfe erhält. Bestimme bei Relativpronomen den Kasus aus dem Relativsatz. Genus und Numerus folgen dem Bezugswort.",
+      "example": "Korrigieren: „Die Kundin, die wir helfen, wartet.“ → „Die Kundin, der wir helfen, wartet.“",
+      "boundary": "„Die Kundin, die uns hilft, wartet.“ Hier ist „die“ Subjekt des Relativsatzes und steht im Nominativ.",
+      "sources": [
+        {
+          "reference": "IDS grammis, E-VALBU, „helfen“, Lesart jmd. hilft jmdm.",
+          "url": "https://grammis.ids-mannheim.de/verbs/view/400561/1"
+        },
+        {
+          "reference": "IDS grammis, Relativ-Pronomen",
+          "url": "https://grammis.ids-mannheim.de/terms/view/1890"
+        }
+      ]
+    },
+    "gra-05": {
+      "title": "In indirekter Rede die Zuschreibung erhalten",
+      "topic": "grammatik",
+      "status": "variante",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "indirekte Rede",
+        "Konjunktiv",
+        "Wiedergabe"
+      ],
+      "path": "regeln/gra-05.md",
+      "scope": "Indirekte Wiedergabe einer Äußerung in sachlichen Texten.",
+      "decision": "Lass in einem eindeutig als Wiedergabe gerahmten dass-Satz einen zulässigen Indikativ stehen. Der Konjunktiv I kann die Redewiedergabe sichtbar machen. Erhalte die Zuschreibung und den Grad der Gewissheit.",
+      "example": "Beibehalten: „Die Sprecherin sagte, dass der Server wieder läuft.“ Auch „Die Sprecherin sagte, der Server laufe wieder.“ kennzeichnet die Aussage als Redewiedergabe.",
+      "boundary": "„Der Server läuft wieder.“ Als isolierter Ersatz verliert der Satz die Zuschreibung an die Sprecherin.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Mit dass eingeleitete indirekte Redewiedergabe",
+          "url": "https://grammis.ids-mannheim.de/fragen/160"
+        },
+        {
+          "reference": "IDS grammis, Direkte und indirekte Redewiedergabe",
+          "url": "https://grammis.ids-mannheim.de/systematische-grammatik/544"
+        }
+      ]
+    },
+    "gra-06": {
+      "title": "Bei Wechselpräpositionen Ort und Ziel unterscheiden",
+      "topic": "grammatik",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Wechselpräposition",
+        "Wo oder wohin",
+        "Ortsangabe",
+        "Bewegungsziel",
+        "im Park oder in den Park",
+        "Bewegung"
+      ],
+      "path": "regeln/gra-06.md",
+      "scope": "Räumlich gebrauchte Wechselpräpositionen mit eindeutigem Orts- oder Zielbezug.",
+      "decision": "Verwende den Dativ für den Ort und den Akkusativ für das Ziel. Entscheide nach der Bedeutung der Wortgruppe. Eine Bewegung kann auch vollständig an einem Ort stattfinden. Bei verbgebundenen Präpositionen prüfe die Rektion.",
+      "example": "Beibehalten: „Mira läuft im Park.“ Das Laufen findet dort statt. „Mira läuft in den Park.“ Der Park ist das Ziel.",
+      "boundary": "„Wir warten auf eine Antwort.“ Die Präposition ist an „warten“ gebunden. Die räumliche Ortsprobe entscheidet hier nicht. Bei unklarem Orts- oder Zielbezug frage nach.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Wechselpräpositionen",
+          "url": "https://grammis.ids-mannheim.de/progr%40mm/6858"
+        },
+        {
+          "reference": "IDS grammis, Präpositionalgruppe",
+          "url": "https://grammis.ids-mannheim.de/sgt/2262"
+        }
+      ]
+    },
+    "gra-07": {
+      "title": "Adjektivendungen am Artikel und Kasus ausrichten",
+      "topic": "grammatik",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Adjektivdeklination",
+        "Adjektivendung",
+        "starke Flexion",
+        "schwache Flexion",
+        "Endungen nach Artikel"
+      ],
+      "path": "regeln/gra-07.md",
+      "scope": "Attributive Adjektive vor einem Substantiv in einer Nominalgruppe.",
+      "decision": "Bestimme Kasus, Numerus und Genus der Gruppe. Prüfe, ob das vorausgehende Artikelwort eine Endung trägt. Im Nominativ Singular heißt es etwa „der rote Helm“, „ein roter Helm“ und ohne Artikel „roter Helm“.",
+      "example": "Korrigieren: „Ein rotes Helm lag auf der Bank.“ → „Ein roter Helm lag auf der Bank.“",
+      "boundary": "„Der Helm ist rot.“ Das Adjektiv steht prädikativ und trägt hier keine Flexionsendung.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Flexion der Adjektive",
+          "url": "https://grammis.ids-mannheim.de/kontrastive-grammatik/3627"
+        },
+        {
+          "reference": "IDS grammis, Adjektiv",
+          "url": "https://grammis.ids-mannheim.de/systematische-grammatik/276"
+        }
+      ]
+    },
+    "ort-01": {
+      "title": "Substantive und substantivierte Infinitive großschreiben",
+      "topic": "rechtschreibung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Großschreibung",
+        "Substantivierung",
+        "beim Lesen"
+      ],
+      "path": "regeln/ort-01.md",
+      "scope": "Substantive und eindeutig wie Substantive gebrauchte Infinitive.",
+      "decision": "Schreibe den substantivisch gebrauchten Infinitiv groß. Artikel oder mit einem Artikel verschmolzene Präpositionen zeigen ihn häufig an.",
+      "example": "Korrigieren: „Beim sortieren fiel die Dublette auf.“ → „Beim Sortieren fiel die Dublette auf.“",
+      "boundary": "„Die Belege lassen sich sortieren.“ Hier ist „sortieren“ Bestandteil des Prädikats und bleibt klein.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 55, Substantive",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6193"
+        },
+        {
+          "reference": "Amtliches Regelwerk 2024, § 57, Substantivierungen",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6194"
+        }
+      ]
+    },
+    "ort-02": {
+      "title": "Trennbare Verben passend zur Satzstellung schreiben",
+      "topic": "rechtschreibung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "trennbares Verb",
+        "abzusagen",
+        "Verbpartikel"
+      ],
+      "path": "regeln/ort-02.md",
+      "scope": "Eindeutig trennbare Verben wie „eintragen“ oder „absagen“.",
+      "decision": "Schreibe die Verbpartikel im Infinitiv, im Partizip und bei Verbendstellung zusammen mit dem Verb. Bei Verbzweit- oder Verberststellung steht die abgetrennte Partikel außerhalb der finiten Form.",
+      "example": "Korrigieren: „Sie sagte den Termin ab und erklärte, warum sie ihn ab sagte.“ → „Sie sagte den Termin ab und erklärte, warum sie ihn absagte.“",
+      "boundary": "„Sie verspricht, den Termin abzusagen.“ Im zu-Infinitiv gehört „zu“ zwischen Verbpartikel und Verbstamm.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 34, trennbare Zusammensetzungen",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6153"
+        }
+      ]
+    },
+    "ort-03": {
+      "title": "Zusammensetzungen mit Kürzeln oder Ziffern koppeln",
+      "topic": "rechtschreibung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Bindestrich",
+        "Abkürzung",
+        "Zusammensetzung"
+      ],
+      "path": "regeln/ort-03.md",
+      "scope": "Zusammensetzungen mit Einzelbuchstaben, Abkürzungen oder Ziffern als Bestandteil.",
+      "decision": "Verbinde die Glieder einer solchen Zusammensetzung mit Bindestrichen. Halte eine bloße Zahl mit Maßangabe von einer Zusammensetzung auseinander.",
+      "example": "Korrigieren: „Wir prüfen den PDF Export und den 3 Stufen Plan.“ → „Wir prüfen den PDF-Export und den 3-Stufen-Plan.“",
+      "boundary": "„Der Tank fasst 3 Liter.“ Die Zahl bildet mit der Einheit hier keine Zusammensetzung.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 40 Abs. 1–3 und § 44",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6159"
+        }
+      ]
+    },
+    "ort-04": {
+      "title": "Höfliche Anrede und vertrauliche Anrede richtig schreiben",
+      "topic": "rechtschreibung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Anrede",
+        "du oder Du",
+        "Sie groß"
+      ],
+      "path": "regeln/ort-04.md",
+      "scope": "Anredepronomen in direkter schriftlicher Ansprache.",
+      "decision": "Schreibe die höfliche Anrede „Sie“ und zugehörige Formen wie „Ihnen“ und „Ihr“ groß. Vertrauliche Formen wie „du“, „ihr“ und „dein“ stehen grundsätzlich klein. In Briefen ist auch die Großschreibung der vertraulichen Anredeformen zulässig.",
+      "example": "Korrigieren: „Frau Berg, können sie uns ihre Rückmeldung schicken?“ → „Frau Berg, können Sie uns Ihre Rückmeldung schicken?“",
+      "boundary": "„Danke für deine Nachricht“ und „Danke für Deine Nachricht“ sind in einem persönlichen Brief möglich. „Sie meldeten sich, weil sie Fragen hatten“ verwendet in der zweiten Teilaussage keine direkte Anrede.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, §§ 65–66, Anredepronomen und Anreden",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6197"
+        }
+      ]
+    },
+    "ort-05": {
+      "title": "Konjunktion „dass“ von Artikel und Pronomen „das“ unterscheiden",
+      "topic": "rechtschreibung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "das oder dass",
+        "Konjunktion"
+      ],
+      "path": "regeln/ort-05.md",
+      "scope": "„das“ und „dass“ in Standardsätzen.",
+      "decision": "Schreibe „dass“, wenn das Wort einen Inhaltssatz einleitet. Schreibe „das“ bei Artikelgebrauch oder als Pronomen. Bei einem Relativsatz kann „welches“ in geeigneten Fällen als Probe dienen.",
+      "example": "Korrigieren: „Wir wissen, das das Gerät funktioniert.“ → „Wir wissen, dass das Gerät funktioniert.“",
+      "boundary": "„Das Gerät, das wir getestet haben, funktioniert.“ Das zweite „das“ bezieht sich auf „Gerät“. Das vorangehende Komma allein entscheidet die Schreibweise nicht.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Rechtschreibwortschatz, „dass“",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibwortschatz/422"
+        },
+        {
+          "reference": "IDS grammis, Relativ-Pronomen",
+          "url": "https://grammis.ids-mannheim.de/terms/view/1890"
+        }
+      ]
+    },
+    "ort-06": {
+      "title": "Anerkannte Varianten der Getrennt- und Zusammenschreibung erhalten",
+      "topic": "rechtschreibung",
+      "status": "variante",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Getrenntschreibung",
+        "Zusammenschreibung",
+        "Staub saugen"
+      ],
+      "path": "regeln/ort-06.md",
+      "scope": "Einzelfälle, für die das amtliche Regelwerk beide Schreibungen aufführt.",
+      "decision": "Akzeptiere bei den belegten Paaren beide Schreibungen. Prüfe weitere Paare im Wörterverzeichnis. Eine Variante ist nur auf ausdrücklichen Wunsch zu vereinheitlichen.",
+      "example": "Beibehalten: „Morgen will ich Staub saugen.“ Auch „Morgen will ich staubsaugen.“ ist möglich.",
+      "boundary": "„Wir werden den Termin absagen.“ Die Freiheit eines ausdrücklich genannten Paars überträgt sich nicht auf andere Verben. Für trennbare Verben siehe `ort-02`.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 33 Abs. 1 E, Verb",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6153"
+        },
+        {
+          "reference": "Amtliches Regelwerk 2024, Amtliches Wörterverzeichnis",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6774"
+        }
+      ]
+    },
+    "sti-01": {
+      "title": "Den Handelnden nennen, wenn er wichtig ist",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Aktiv oder Passiv",
+        "Handelnder",
+        "Zuständigkeit"
+      ],
+      "path": "regeln/sti-01.md",
+      "scope": "Anleitungen, Verwaltungstexte und Berichte mit einem erkennbaren und für die Lesenden relevanten Handelnden.",
+      "decision": "Bevorzuge eine aktive Formulierung, wenn sie die Zuständigkeit sichtbar macht. Übernimm den Handelnden aus dem Text oder aus sicherem Kontext. Lass das Passiv stehen, wenn das Ergebnis im Vordergrund steht oder der Handelnde unbekannt ist.",
+      "example": "Vorschlagen: „Die Termine werden vom Empfang bestätigt.“ → „Der Empfang bestätigt die Termine.“",
+      "boundary": "„Der Zugang wurde gesperrt.“ Der Satz nennt keinen Handelnden. Erfinde bei der Überarbeitung keine Zuständigkeit.",
+      "sources": [
+        {
+          "reference": "Servicestandard des Bundes, „Verständlich schreiben mit Einfacher Sprache“, Satzebene",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        },
+        {
+          "reference": "IDS grammis, Passiv",
+          "url": "https://grammis.ids-mannheim.de/sgt/2237"
+        }
+      ]
+    },
+    "sti-02": {
+      "title": "Eine Handlung mit einem Verb ausdrücken",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Nominalstil",
+        "Funktionsverb",
+        "Substantivierung"
+      ],
+      "path": "regeln/sti-02.md",
+      "scope": "Gebrauchstexte mit einer vermeidbaren Verbindung aus Funktionsverb und Substantiv.",
+      "decision": "Formuliere die Handlung mit einem passenden Verb, wenn Zeit, Beteiligte und fachliche Bedeutung gleich bleiben.",
+      "example": "Vorschlagen: „Die Werkstatt nimmt eine Überprüfung des Ventils vor.“ → „Die Werkstatt prüft das Ventil.“",
+      "boundary": "„Die Genehmigung gilt bis Juni.“ Hier bezeichnet „Genehmigung“ den Gegenstand der Aussage. Ein Umbau mit „genehmigen“ würde die Aussage verändern.",
+      "sources": [
+        {
+          "reference": "Servicestandard des Bundes, „Verständlich schreiben mit Einfacher Sprache“, Wortebene, Verben und Substantivierungen",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        },
+        {
+          "reference": "Leibniz-Institut für Deutsche Sprache und Normenkontrollrat Baden-Württemberg, „Wie kann die Verständlichkeit behördlicher Texte verbessert werden?“, Abschnitt 2.4, Substantivierungen",
+          "url": "https://www.normenkontrollrat-bw.de/fileadmin/_normenkontrollrat/PDFs/News/200311_NKR-BW_IDS_Handreichung_Verstaendlichkeit_behoerdliche_Texte.pdf"
+        }
+      ]
+    },
+    "sti-03": {
+      "title": "Fachbegriffe am Bedarf der Zielgruppe erklären",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Fachbegriff",
+        "Fachsprache",
+        "Wort erklären"
+      ],
+      "path": "regeln/sti-03.md",
+      "scope": "Leserorientierte Sachtexte mit erklärungsbedürftigen Fachausdrücken.",
+      "decision": "Nutze ein gebräuchliches Wort, wenn es die gleiche Bedeutung hat. Erhalte einen präzisen Fachbegriff, wenn er für das Verständnis oder die weitere Suche wichtig ist. Erkläre ihn beim ersten Vorkommen, sofern die Zielgruppe ihn voraussichtlich nicht kennt.",
+      "example": "Vorschlagen: „Der Rückstau aktivierte den Bypass.“ → „Der Rückstau aktivierte den Bypass, eine Umleitung für das Wasser.“ Gültig für einen Wasserbypass.",
+      "boundary": "„Höhere Gewalt“ kann einen fachlich oder rechtlich bestimmten Begriff bezeichnen. Ersetze ihn nur, wenn der konkrete Kontext die Gleichwertigkeit belegt.",
+      "sources": [
+        {
+          "reference": "Servicestandard des Bundes, „Verständlich schreiben mit Einfacher Sprache“, Wortebene, gebräuchliche Wörter und Fachbegriffe",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        },
+        {
+          "reference": "Leibniz-Institut für Deutsche Sprache und Normenkontrollrat Baden-Württemberg, „Wie kann die Verständlichkeit behördlicher Texte verbessert werden?“, Abschnitt 2.4, juristische Fachbegriffe",
+          "url": "https://www.normenkontrollrat-bw.de/fileadmin/_normenkontrollrat/PDFs/News/200311_NKR-BW_IDS_Handreichung_Verstaendlichkeit_behoerdliche_Texte.pdf"
+        }
+      ]
+    },
+    "sti-04": {
+      "title": "Lange Sätze an sinnvollen Stellen teilen",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Schachtelsatz",
+        "lange Sätze",
+        "Satz aufteilen"
+      ],
+      "path": "regeln/sti-04.md",
+      "scope": "Dicht verschachtelte Sätze, in denen Handlung, Bedingung oder Folge schwer zu erkennen sind.",
+      "decision": "Entlaste den Satz, wenn sich die Information auf mehrere klar verbundene Sätze verteilen lässt. Wiederhole bei Bedarf das Bezugswort. Halte den Bezug von Bedingungen, Ausnahmen und Verneinungen fest.",
+      "example": "Vorschlagen: „Wenn der Scanner ausfällt, senden Sie die Liste per E-Mail, sofern sie keine vertraulichen Daten enthält.“ → „Bei einem Ausfall des Scanners senden Sie die Liste per E-Mail. Das gilt nur für Listen ohne vertrauliche Daten.“",
+      "boundary": "„Wenn das Ventil klemmt, schließen Sie den Zulauf.“ Bedingung und Handlung sind bereits gut erkennbar. Ein Schnitt ist entbehrlich.",
+      "sources": [
+        {
+          "reference": "Servicestandard des Bundes, „Verständlich schreiben mit Einfacher Sprache“, Satzebene, Gliederung und Satzteilung",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        },
+        {
+          "reference": "Leibniz-Institut für Deutsche Sprache und Normenkontrollrat Baden-Württemberg, „Wie kann die Verständlichkeit behördlicher Texte verbessert werden?“, Abschnitt 2.4, Einschübe",
+          "url": "https://www.normenkontrollrat-bw.de/fileadmin/_normenkontrollrat/PDFs/News/200311_NKR-BW_IDS_Handreichung_Verstaendlichkeit_behoerdliche_Texte.pdf"
+        }
+      ]
+    },
+    "sti-05": {
+      "title": "Abkürzungen beim ersten relevanten Auftreten auflösen",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Abkürzungen ausschreiben",
+        "Kürzel auflösen"
+      ],
+      "path": "regeln/sti-05.md",
+      "scope": "Sachtexte für Leserinnen und Leser mit unbekanntem oder gemischtem Fachwissen.",
+      "decision": "Schreibe einen wenig bekannten Fachausdruck beim ersten Gebrauch aus. Führe die Abkürzung zusätzlich ein, wenn sie im weiteren Text wiederkehrt. Prüfe jede Auflösung am Kontext.",
+      "example": "Vorschlagen: „Das BGM startet im Mai.“ → „Das betriebliche Gesundheitsmanagement (BGM) startet im Mai.“ Voraussetzung ist, dass genau dieser Ausdruck gemeint ist und „BGM“ später wieder gebraucht wird.",
+      "boundary": "„km“ in einer Streckenangabe kann für die Zielgruppe klar sein. Ein mehrdeutiges Kürzel bekommt erst nach Klärung eine Auflösung.",
+      "sources": [
+        {
+          "reference": "Servicestandard des Bundes, „Verständlich schreiben mit Einfacher Sprache“, Wortebene, Abkürzungen",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        }
+      ]
+    },
+    "sti-06": {
+      "title": "Modalität, Menge und Bedingungen erhalten",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Modalität",
+        "Vorbehalt",
+        "Zitat",
+        "Zahlen",
+        "Zusicherung",
+        "Frist",
+        "Einschränkung"
+      ],
+      "path": "regeln/sti-06.md",
+      "scope": "Jede inhaltserhaltende Überarbeitung von Anleitungen, Berichten und Mitteilungen.",
+      "decision": "Vergleiche Ausgangstext und Fassung auf Akteur, Modalität, Zahlen, Einheiten, Fristen, Negation, Ausnahmen und Zuschreibung. Prüfe, ob Pflicht, Erlaubnis oder Möglichkeit nach der Änderung denselben Status hat. Erhalte Zitate im Wortlaut und lass Vorläufigkeit, Schätzspannen sowie zugeschriebene Aussagen erkennbar. Verwirf eine Umformulierung, wenn sich diese Angaben dabei verschieben.",
+      "example": "Beibehalten: „Sie können bis Freitag eine Kopie anfordern.“ Die Kopie ist optional. „Fordern Sie bis Freitag eine Kopie an“ würde den Charakter der Aussage ändern.",
+      "boundary": "Eine offenkundig gemeinte Anweisung darf direkt formuliert werden, wenn der Kontext die Verbindlichkeit eindeutig trägt.",
+      "sources": [
+        {
+          "reference": "Leibniz-Institut für Deutsche Sprache und Normenkontrollrat Baden-Württemberg, „Wie kann die Verständlichkeit behördlicher Texte verbessert werden?“, Abschnitt 2.4, Aufforderung im Merkblatt",
+          "url": "https://www.normenkontrollrat-bw.de/fileadmin/_normenkontrollrat/PDFs/News/200311_NKR-BW_IDS_Handreichung_Verstaendlichkeit_behoerdliche_Texte.pdf"
+        },
+        {
+          "reference": "Servicestandard des Bundes, „Verständlich schreiben mit Einfacher Sprache“, Wortebene, Modalverben",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        }
+      ]
+    },
+    "sti-07": {
+      "title": "Leerformeln durch belegte Information ersetzen",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Füllwörter",
+        "Vorbemerkung",
+        "Floskel",
+        "leere Einleitung",
+        "Meta-Satz"
+      ],
+      "path": "regeln/sti-07.md",
+      "scope": "Einleitungen und Übergänge, die lediglich Bedeutung ankündigen oder den Textablauf wiederholen.",
+      "decision": "Streiche eine Formel, wenn Inhalt, Ton und Leserführung erhalten bleiben. Ersetze eine abstrakte Formulierung durch eine konkrete Aussage, sofern das vorhandene Material diese Aussage trägt.",
+      "example": "Vorschlagen: „An dieser Stelle ist festzuhalten, dass der Schalter ab Montag um neun Uhr öffnet.“ → „Der Schalter öffnet ab Montag um neun Uhr.“",
+      "boundary": "„Für die Anmeldung sind zwei Schritte nötig.“ Beibehalten, wenn der Satz den Aufbau einer Anleitung erklärt. Fehlt im Ausgangstext die Öffnungszeit, ergänze keine Uhrzeit.",
+      "sources": [
+        {
+          "reference": "Servicestandard des Bundes, Wortebene: Füllwörter",
+          "url": "https://servicestandard.gov.de/handbuch/anleitungen/verstaendlich-schreiben-mit-einfacher-sprache/"
+        },
+        {
+          "reference": "Humanizer (Deutsch), Lexik und Struktur als redaktionelle Methode",
+          "url": "https://github.com/F-DK/humanizer-de/blob/main/SKILL.md"
+        }
+      ]
+    },
+    "sti-08": {
+      "title": "Stilmuster erst im Zusammenhang beurteilen",
+      "topic": "stil",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Wiederholung",
+        "Satzanfang",
+        "Rhythmus",
+        "Schablone",
+        "Gedankenstrich",
+        "Register"
+      ],
+      "path": "regeln/sti-08.md",
+      "scope": "Satzanfänge, Hervorhebungen, Reihungen und Übergänge, die in einem Textabschnitt auffällig gleichförmig wirken.",
+      "decision": "Prüfe, welche Funktion die Wiederholung im Abschnitt erfüllt. Ändere sie, wenn sie das Lesen erschwert. Nutze dafür die vorhandenen Beziehungen zwischen den Aussagen. Ein einzelnes Stilmittel liefert keinen Änderungsgrund.",
+      "example": "Vorschlagen: „Wir bestätigen den Eingang am Montag. Wir informieren Sie am Dienstag. Wir senden den Bescheid am Mittwoch.“ → „Wir bestätigen den Eingang am Montag, informieren Sie am Dienstag und senden den Bescheid am Mittwoch.“",
+      "boundary": "„Prüfen Sie Datum, Betrag und Unterschrift.“ Beibehalten: Die Dreierliste erleichtert die Kontrolle. Gleichförmige Schritte in einer Checkliste können das Lesen erleichtern.",
+      "sources": [
+        {
+          "reference": "Humanizer (Deutsch), Strukturprüfung und Rhythmus",
+          "url": "https://github.com/F-DK/humanizer-de/blob/main/SKILL.md"
+        },
+        {
+          "reference": "IDS grammis, Wortstellung und Informationsstruktur",
+          "url": "https://grammis.ids-mannheim.de/progr%40mm/4554"
+        }
+      ]
+    },
+    "tex-01": {
+      "title": "Grund, Folge, Bedingung und Gegensatz erkennbar verbinden",
+      "topic": "textzusammenhang",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Konnektor",
+        "Grund oder Folge",
+        "Kausalität"
+      ],
+      "path": "regeln/tex-01.md",
+      "scope": "Satzübergreifende Zusammenhänge, die für die Aussage wichtig sind.",
+      "decision": "Wähle einen Konnektor für die belegte Beziehung. Verwende etwa „weil“ für einen Grund, „deshalb“ für eine Folge und „obwohl“ für einen eingeräumten Gegensatz. Wenn die Beziehung offen ist, lass sie offen.",
+      "example": "Vorschlagen: „Im Protokoll fehlt der Beschluss. Aus diesem Grund lässt sich das Datum nicht bestätigen.“ → „Im Protokoll fehlt der Beschluss. Deshalb lässt sich das Datum nicht bestätigen.“",
+      "boundary": "„Nach dem Update stiegen die Beschwerden.“ Der Satz belegt eine zeitliche Abfolge. Ergänze einen Kausalzusammenhang erst mit einem Beleg.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Konnektoren, typische Beispiele und semantische Beziehungen",
+          "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1182"
+        }
+      ]
+    },
+    "tex-02": {
+      "title": "Mehrdeutige Bezüge mit einem Namen oder Begriff klären",
+      "topic": "textzusammenhang",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "unklarer Bezug",
+        "Pronomen mehrdeutig"
+      ],
+      "path": "regeln/tex-02.md",
+      "scope": "Pronomen und Verweiswörter mit mehreren plausiblen Bezugsgrößen.",
+      "decision": "Ersetze das Pronomen durch den belegten Namen oder Begriff, wenn die Mehrdeutigkeit eine falsche Lesart nahelegt. Erhalte die Mehrdeutigkeit oder frage gezielt nach, wenn sich der Bezug aus dem Kontext nicht entscheiden lässt.",
+      "example": "Rückfragen: „Die Ärztin rief die Betreuerin an. Sie sollte den Termin bestätigen.“ → „Wer sollte den Termin bestätigen?“",
+      "boundary": "„Der Kurier brachte das Paket. Es war beschädigt.“ Hier ist der Bezug von „es“ eindeutig. Eine Wiederholung ist entbehrlich.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Pronomen, Wiederaufnahme",
+          "url": "https://grammis.ids-mannheim.de/sgt/2194"
+        },
+        {
+          "reference": "IDS grammis, Wortstellung und Informationsstruktur",
+          "url": "https://grammis.ids-mannheim.de/progr%40mm/4554"
+        }
+      ]
+    },
+    "tex-03": {
+      "title": "Bekanntes mit neuer Information verbinden",
+      "topic": "textzusammenhang",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Thema Rhema",
+        "Kohäsion",
+        "Bekannte Information"
+      ],
+      "path": "regeln/tex-03.md",
+      "scope": "Aufeinanderfolgende Sätze eines erläuternden Absatzes.",
+      "decision": "Beginne einen Folgesatz mit einem bekannten Gegenstand, wenn das den Übergang erleichtert. Gib derselben Sache denselben Namen, sofern ein Wortwechsel eine zweite Sache nahelegen würde.",
+      "example": "Vorschlagen: „Das Lager nutzt eine digitale Bestandsliste. Die Tabelle wird täglich aktualisiert.“ → „Das Lager nutzt eine digitale Bestandsliste. Diese Liste wird täglich aktualisiert.“ Voraussetzung ist, dass beide Sätze dieselbe Liste meinen.",
+      "boundary": "Ein Satz kann eine neue oder kontrastierende Information an den Anfang stellen, wenn der Schwerpunkt dort liegen soll.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Wortstellung und Informationsstruktur",
+          "url": "https://grammis.ids-mannheim.de/progr%40mm/4554"
+        },
+        {
+          "reference": "Anke Schmitz, „Globale Textkohäsion zur Förderung des Textverständnisses“, Abstract, Untersuchung mit Schülerinnen und Schülern der neunten Jahrgangsstufe",
+          "url": "https://didaktik-deutsch.de/index.php/dideu/article/view/490"
+        }
+      ]
+    },
+    "tex-04": {
+      "title": "Absätze nach Aufgabe oder Frage gliedern",
+      "topic": "textzusammenhang",
+      "status": "empfehlung",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Absatz gliedern",
+        "Überschrift",
+        "Leseführung"
+      ],
+      "path": "regeln/tex-04.md",
+      "scope": "Anleitungen, Mitteilungen und längere Erläuterungen mit mehreren Handlungsschritten oder Informationszielen.",
+      "decision": "Fasse zusammengehörige Schritte in einem Absatz oder einer Liste zusammen. Schreibe Überschriften so, dass Lesende den Inhalt des folgenden Abschnitts vorhersagen können.",
+      "example": "Vorschlagen: Gliedere einen gemischten Abschnitt „Informationen“ in „Unterlagen einreichen“ und „Rückmeldung erhalten“, wenn er beide Schritte behandelt.",
+      "boundary": "Ein kurzer Absatz, der nur einen Termin und den Ort nennt, braucht keine zwei Zwischenüberschriften.",
+      "sources": [
+        {
+          "reference": "Schreibzentrum der TU Dresden, „Starthilfe Schreiben“, S. 37–38, Roter Faden und Textpfad",
+          "url": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/schreibzentrum/infothek/181121_SZD_Starthilfe_dt_pdf_web.pdf?lang=de"
+        },
+        {
+          "reference": "Europäische Kommission, „Klar und deutlich schreiben“, Tipp zur lesergerechten Planung",
+          "url": "https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3Abb87884e-4cb6-4985-b796-70784ee181ce.0019.02%2FDOC_1"
+        }
+      ]
+    },
+    "var-01": {
+      "title": "Schweizer ss-Schreibung erhalten",
+      "topic": "sprachvarianten",
+      "status": "variante",
+      "locales": [
+        "de-CH"
+      ],
+      "keywords": [
+        "Schweizer Schreibweise",
+        "Strasse",
+        "Eszett"
+      ],
+      "path": "regeln/var-01.md",
+      "scope": "Schweizer Schreibprofil. Der amtliche Beleg nennt auch Liechtenstein.",
+      "decision": "Erhalte in einem Schweizer Text „ss“ an Stellen, an denen andere Normprofile „ß“ verwenden. Für eine neu erzeugte Schweizer Fassung verwende durchgängig „ss“. Bewahre belegte Eigennamen und wörtliche Zitate.",
+      "example": "Beibehalten: „Die Strasse wird am Montag gesperrt.“",
+      "boundary": "„Straße“ kann in einem deutschen Zitat oder amtlichen Eigennamen auch in einem Schweizer Dokument stehen.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 25 E2",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6180"
+        },
+        {
+          "reference": "Schweizerische Bundeskanzlei, Schreibweisungen, deutsche Amtssprache",
+          "url": "https://www.bk.admin.ch/de/schreibweisungen"
+        }
+      ]
+    },
+    "var-02": {
+      "title": "„Jänner“ als Standardvariante im österreichischen Kontext erhalten",
+      "topic": "sprachvarianten",
+      "status": "variante",
+      "locales": [
+        "de-AT",
+        "de-DE"
+      ],
+      "keywords": [
+        "Jänner oder Januar",
+        "Österreich"
+      ],
+      "path": "regeln/var-02.md",
+      "scope": "Österreichisch geprägte Texte und seltener süddeutscher Gebrauch.",
+      "decision": "Erhalte „Jänner“, wenn es zum Sprachprofil des Textes passt. Wandle es für eine ausdrücklich länderübergreifend vereinheitlichte Fassung in „Januar“ um, sofern das Zielprofil das erfordert.",
+      "example": "Beibehalten: „Die Anmeldung beginnt am 9. Jänner.“",
+      "boundary": "„Die Anmeldung beginnt am 9. Januar.“ Auch diese Form ist verständlich. Bei einem wörtlichen Zitat bleibt die belegte Form erhalten.",
+      "sources": [
+        {
+          "reference": "Duden, Einträge „Jänner“ und „Januar“, regionale Gebrauchsangabe unter „Jänner“",
+          "url": "https://www.duden.de/rechtschreibung/Jaenner"
+        },
+        {
+          "reference": "Duden, Eintrag „Januar“",
+          "url": "https://www.duden.de/rechtschreibung/Januar"
+        }
+      ]
+    },
+    "var-03": {
+      "title": "Regionale Perfektformen von stehen, sitzen und liegen erhalten",
+      "topic": "sprachvarianten",
+      "status": "variante",
+      "locales": [
+        "de-DE",
+        "de-AT",
+        "de-CH"
+      ],
+      "keywords": [
+        "bin gesessen",
+        "habe gesessen",
+        "Perfekt mit sein"
+      ],
+      "path": "regeln/var-03.md",
+      "scope": "Belegte regionale Hilfsverbvarianten bei stehen, sitzen und liegen.",
+      "decision": "Akzeptiere bei den beschriebenen Verben die regional passende Perfektbildung mit „sein“ ebenso wie die verbreitete Variante mit „haben“. Bestimme zuerst das gemeinte Verb und seinen Gebrauch.",
+      "example": "Beibehalten: „Wir sind lange vor der Tür gestanden.“ In einem süddeutsch, österreichisch oder schweizerisch geprägten Text ist diese Form möglich.",
+      "boundary": "„Wir haben lange vor der Tür gestanden.“ Auch diese Form ist möglich. Übertrage die Variation nicht automatisch auf jedes Verb.",
+      "sources": [
+        {
+          "reference": "IDS grammis, Regionale Varianten beim Perfekt mit sein oder haben",
+          "url": "https://grammis.ids-mannheim.de/fragen/87"
+        }
+      ]
+    },
+    "zei-01": {
+      "title": "Nebensätze mit Komma abgrenzen",
+      "topic": "zeichensetzung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Nebensatz",
+        "Komma vor dass",
+        "Infinitivgruppe"
+      ],
+      "path": "regeln/zei-01.md",
+      "scope": "Finite und satzwertige infinite Nebensätze in fortlaufender Prosa.",
+      "decision": "Setze ein Komma an die Grenze zum übergeordneten Satz. Markiere einen eingeschobenen Nebensatz mit zwei Kommas. Prüfe bei einem zu-Infinitiv, ob er einen eigenen Nebensatz oder einen Teil des Prädikats bildet.",
+      "example": "Korrigieren: „Wir hoffen den Entwurf morgen abzugeben.“ → „Wir hoffen, den Entwurf morgen abzugeben.“",
+      "boundary": "„Der Fehler scheint behoben zu sein.“ Das Prädikat enthält den Infinitiv. Hier steht kein Komma. Für einfache zu-Infinitive siehe `zei-02`.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 73 E1 und E4",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6203"
+        }
+      ]
+    },
+    "zei-02": {
+      "title": "Einfache zu-Infinitive als Varianten behandeln",
+      "topic": "zeichensetzung",
+      "status": "variante",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Komma optional",
+        "einfacher zu Infinitiv",
+        "einfacher Infinitiv",
+        "Infinitiv ohne Erweiterung",
+        "fakultatives Komma"
+      ],
+      "path": "regeln/zei-02.md",
+      "scope": "Nicht erweiterte zu-Infinitive, die sich als infiniter Nebensatz oder als Wortgruppe auffassen lassen.",
+      "decision": "Akzeptiere die Stellung mit Komma bei Satzauffassung und ohne Komma bei Auffassung als Wortgruppe. Bei einem erweiterten satzwertigen Infinitiv oder einem mehrteiligen Prädikat entscheide nach `zei-01`.",
+      "example": "Beibehalten: „Mara hat versucht zu pfeifen.“ Auch „Mara hat versucht, zu pfeifen.“ ist möglich.",
+      "boundary": "„Mara hat versucht, die Melodie zu pfeifen.“ Der satzwertige Infinitiv ist hier erweitert. Setze das Komma.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 73 E1, E2 und E4",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6203"
+        }
+      ]
+    },
+    "zei-03": {
+      "title": "Gleichrangige Glieder in Aufzählungen trennen",
+      "topic": "zeichensetzung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Aufzählung",
+        "Komma vor und",
+        "Reihung"
+      ],
+      "path": "regeln/zei-03.md",
+      "scope": "Einfache Reihungen gleichrangiger Glieder und das abschließende „und“ oder „oder“.",
+      "decision": "Trenne gleichrangige Glieder ohne verbindende Konjunktion durch Kommas. Setze bei einer einfachen Gliederreihung vor dem abschließenden „und“ oder „oder“ kein Komma.",
+      "example": "Korrigieren: „Wir brauchen Papier Umschläge, und Etiketten.“ → „Wir brauchen Papier, Umschläge und Etiketten.“",
+      "boundary": "„Wir messen heute, und ihr prüft morgen.“ Bei zwei selbstständigen Sätzen darf ein Komma die Gliederung verdeutlichen. Siehe `zei-04`.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, §§ 70–71",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6201"
+        }
+      ]
+    },
+    "zei-04": {
+      "title": "Komma zwischen selbstständigen und- oder oder-Sätzen tolerieren",
+      "topic": "zeichensetzung",
+      "status": "variante",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Gliederungskomma",
+        "Komma zwischen Hauptsätzen"
+      ],
+      "path": "regeln/zei-04.md",
+      "scope": "Mit „und“ oder „oder“ verbundene Teilsätze, die jeweils für sich stehen können.",
+      "decision": "Lass ein vorhandenes Gliederungskomma zu. Schlage es nur vor, wenn es die Grenze der Sätze leichter erkennbar macht.",
+      "example": "Beibehalten: „Lea prüft die Werte, und Noah bereitet die Grafik vor.“ Die Form ohne Komma ist ebenfalls zulässig.",
+      "boundary": "„Lea prüft die Werte und bereitet die Grafik vor.“ Der zweite Teil kann in dieser Form nicht als selbstständiger Aussagesatz stehen. Hier greift diese Wahlmöglichkeit nicht.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 71 E3",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6201"
+        }
+      ]
+    },
+    "zei-05": {
+      "title": "Eingeschobene Namenserläuterungen beidseitig abgrenzen",
+      "topic": "zeichensetzung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Apposition",
+        "Einschub",
+        "Zusatz"
+      ],
+      "path": "regeln/zei-05.md",
+      "scope": "Eindeutig als Zusatz eingeschobene, substantivische Erläuterungen zu einer bereits bestimmten Person oder Sache.",
+      "decision": "Setze vor und nach dem eingeschobenen Zusatz ein Komma.",
+      "example": "Korrigieren: „Nora Berg, die Projektleiterin stellt den Ablauf vor.“ → „Nora Berg, die Projektleiterin, stellt den Ablauf vor.“",
+      "boundary": "„Die Projektleiterin Nora Berg stellt den Ablauf vor.“ Amt und Name bilden hier eine Einheit.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 72 E1, Zusätze",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6202"
+        }
+      ]
+    },
+    "zei-06": {
+      "title": "Nach dem Doppelpunkt nach der folgenden Einheit entscheiden",
+      "topic": "zeichensetzung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Doppelpunkt",
+        "Groß oder klein nach Doppelpunkt"
+      ],
+      "path": "regeln/zei-06.md",
+      "scope": "Fortlaufender Text mit einer Ankündigung und einer folgenden Erläuterung.",
+      "decision": "Beginne nach einem Doppelpunkt groß, wenn ein selbstständiger Satz oder ein Satzäquivalent folgt. Bei einzelnen Wörtern oder Gruppen gelten die üblichen Regeln für die Wortart.",
+      "example": "Korrigieren: „Die Lage ist klar: der Termin fällt aus.“ → „Die Lage ist klar: Der Termin fällt aus.“",
+      "boundary": "„Die verfügbaren Farben: grün und blau.“ Die Aufzählung besteht aus Adjektiven, die hier kleingeschrieben werden.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 75, Doppelpunkt",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6207"
+        },
+        {
+          "reference": "Amtliches Regelwerk 2024, § 54 Abs. 1, Ganzsatzbeginn",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6162"
+        }
+      ]
+    },
+    "zei-07": {
+      "title": "Freistehende Überschriften ohne Schlusspunkt schreiben",
+      "topic": "zeichensetzung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "Schlusspunkt",
+        "Überschrift",
+        "Titel"
+      ],
+      "path": "regeln/zei-07.md",
+      "scope": "Freistehende Überschriften und Zeilen dieser Art.",
+      "decision": "Lass den abschließenden Punkt weg. Frage- oder Ausrufezeichen können stehen, wenn die Überschrift als Frage oder Ausruf formuliert ist.",
+      "example": "Korrigieren: freistehende Überschrift „Die nächsten Schritte.“ → „Die nächsten Schritte“",
+      "boundary": "„Wie reichen Sie den Antrag ein?“ behält als Frageüberschrift sein Fragezeichen.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 67 E2 sowie §§ 68–69, Schlusszeichen",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6200"
+        }
+      ]
+    },
+    "zei-08": {
+      "title": "Bei direkter Rede Satzzeichen richtig zuordnen",
+      "topic": "zeichensetzung",
+      "status": "pflicht",
+      "locales": [
+        "de"
+      ],
+      "keywords": [
+        "direkte Rede",
+        "Anführungszeichen",
+        "Begleitsatz"
+      ],
+      "path": "regeln/zei-08.md",
+      "scope": "Wörtliche Rede, auf die ein Redebegleitsatz folgt.",
+      "decision": "Setze das trennende Komma nach dem schließenden Anführungszeichen. Ein zur Rede gehörendes Frage- oder Ausrufezeichen bleibt vor dem Anführungszeichen. Der Punkt einer Aussage entfällt in dieser Stellung.",
+      "example": "Korrigieren: „‚Kommst du morgen?‘ fragte Juri.“ → „‚Kommst du morgen?‘, fragte Juri.“ Die äußeren Zeichen rahmen hier den gesamten Beispielsatz.",
+      "boundary": "„Juri fragte: ‚Kommst du morgen?‘“ Vorangestellter Begleitsatz und direkte Rede werden anders verbunden.",
+      "sources": [
+        {
+          "reference": "Amtliches Regelwerk 2024, § 79 E1, Anführungszeichen",
+          "url": "https://grammis.ids-mannheim.de/rechtschreibung/6211"
+        }
+      ]
+    }
+  }
+}

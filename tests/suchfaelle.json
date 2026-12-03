@@ -1,0 +1,92 @@
+[
+  {
+    "query": "Kann man bei einem einfachen Infinitiv das Komma weglassen?",
+    "expected": "zei-02",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Muss die indirekte Rede im Konjunktiv stehen?",
+    "expected": "gra-05",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Wo steht das Verb nach weil?",
+    "expected": "gra-02",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Warum hat der Artikel nach helfen Dativ?",
+    "expected": "gra-04",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Schreibt man Strasse in der Schweiz mit Eszett?",
+    "expected": "var-01",
+    "locale": "de-CH"
+  },
+  {
+    "query": "Passt Jänner für ein Schreiben an österreichische Kunden?",
+    "expected": "var-02",
+    "locale": "de-AT"
+  },
+  {
+    "query": "Was ist im Park oder in den Park grammatisch richtig?",
+    "expected": "gra-06",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Welche Endungen braucht ein Adjektiv nach einem bestimmten Artikel?",
+    "expected": "gra-07",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Darf ich diese leere Einleitung kürzen?",
+    "expected": "sti-07",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Soll ich die Wiederholung am Satzanfang ändern?",
+    "expected": "sti-08",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Welche Quelle brauche ich, wenn ich schreibe: Studien zeigen das?",
+    "expected": "arg-04",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Soll ich den Vorbehalt bei der Überarbeitung behalten?",
+    "expected": "sti-06",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Wer ist der Handelnde bei Aktiv oder Passiv?",
+    "expected": "sti-01",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Wann steht nach der Überschrift ein Schlusspunkt?",
+    "expected": "zei-07",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Schreibt man eine Zusammensetzung mit Abkürzung mit Bindestrich?",
+    "expected": "ort-03",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Warum ist das Pronomen hier mehrdeutig?",
+    "expected": "tex-02",
+    "locale": "de-DE"
+  },
+  {
+    "query": "Gezeitenkraftwerk und Vogelflug",
+    "expected": null,
+    "locale": "de-DE"
+  },
+  {
+    "query": "Strasse und Eszett",
+    "expected": null,
+    "locale": "de-AT"
+  }
+]
