@@ -100,3 +100,22 @@ python3 -m unittest discover -s tests -v
 ```
 
 Der Build erzeugt `rules.json` deterministisch. Das [JSON-Schema](rules.schema.json) dokumentiert die Schnittstelle. Für Belege, Beispiele und Abnahme siehe [Quellen](QUELLEN.md), [Beispielsammlung](BEISPIELE.md) und [Prüfbericht](PRUEFBERICHT.md). Beiträge folgen [CONTRIBUTING.md](CONTRIBUTING.md). Die Nutzungsrechte stehen in [LICENSE](LICENSE).
+
+## ForwardHaus
+
+**Strategie und Aktivierung für Unternehmen im Aufbruch**
+
+Unternehmen im Aufbruch klären mit uns, wohin sie wachsen, und bringen es in den Alltag.
+
+### Von der Richtung bis zum Arbeitsplatz.
+
+1. **Richtung klären.** Für die Geschäftsführung: Wohin soll das Unternehmen wachsen?<br>
+   Ziel am Ende: Ein beschlossener Plan: Ziele, wenige Kennzahlen und was bewusst nicht gemacht wird.
+2. **In den Alltag bringen.** Für Führungskräfte: Wer entscheidet, und wer macht was?<br>
+   Ziel am Ende: Klare Zuständigkeiten, an einem echten Fall ausprobiert.
+3. **Wirkung messen.** Für die Organisation: Kommt es bei den Menschen an?<br>
+   Ziel am Ende: Eine Messung vorher und nachher. Danach entscheiden Sie: weitermachen, ändern oder stoppen.
+
+- [Forward Radar](https://radar.forwardhaus.de/): Die Selbsteinschätzung für Ihr Vorhaben.
+- [Morgenfähig](https://morgenfaehig.forwardhaus.de): Jeden Sonntag eine klare Reflexion zu Führung, Organisationen und Fähigkeiten der Zukunft.
+- [forwardhaus.de](https://forwardhaus.de/)
